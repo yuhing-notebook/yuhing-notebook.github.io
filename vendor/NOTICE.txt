@@ -1,0 +1,2 @@
+opencc-js 1.4.2, source: https://github.com/nk2028/opencc-js/tree/v1.4.2
+Browser UMD bundle extracted without modification from the user's previous OpenCC.gs.txt (originally dist/umd/full.js). Code MIT; bundled OpenCC data Apache-2.0 (OpenCC project / contributors, https://github.com/BYVoid/OpenCC). See accompanying licenses. Original package copyright and any additional notices should be checked against the official distribution before public release.
