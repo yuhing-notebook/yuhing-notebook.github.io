@@ -1,5 +1,5 @@
 'use strict';
-const PREFIX='yuhing-classnote-pages-', CACHE=PREFIX+'2.0.0';
+const PREFIX='yuhing-classnote-pages-', CACHE=PREFIX+'2.1.0';
 const paths=['./','index.html','config.js','styles.css','core.js','app.js','vendor/opencc.js','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png'];
 const scope=self.registration.scope, allowed=new Set(paths.map(p=>new URL(p,scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(paths.map(p=>new URL(p,scope).href)))));
